@@ -1,0 +1,113 @@
+/* ============================================
+   ProductCard.css
+   ============================================ */
+
+.card {
+  background: var(--white);
+  border-radius: 18px;
+  border: 2px solid var(--border);
+  overflow: hidden;
+  transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+}
+.card:hover { transform: translateY(-4px); }
+.card--boy  { border-color: var(--border-boy); }
+.card--girl { border-color: var(--border-girl); }
+.card--boy:hover  { box-shadow: 0 16px 36px rgba(74,144,217,0.15);  border-color: var(--boy);  }
+.card--girl:hover { box-shadow: 0 16px 36px rgba(255,107,157,0.15); border-color: var(--girl); }
+.card--list { display: flex; flex-direction: row; }
+
+/* Image */
+.card__img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.card__img--boy  { background: var(--img-boy);  }
+.card__img--girl { background: var(--img-girl); }
+.card--list .card__img { width: 130px; min-width: 130px; aspect-ratio: unset; height: 155px; }
+
+.card__emoji { display: block; line-height: 1; }
+
+/* Badges */
+.card__badge {
+  position: absolute;
+  top: 8px; left: 8px;
+  font-size: 10px; font-weight: 800;
+  padding: 3px 9px; border-radius: 20px;
+  letter-spacing: 0.5px;
+}
+.card__badge--new  { background: var(--teal);    color: #fff; }
+.card__badge--sale { background: var(--primary);  color: #fff; }
+
+.card__age {
+  position: absolute;
+  bottom: 8px; left: 8px;
+  background: rgba(255,255,255,0.92);
+  font-size: 10px; font-weight: 800;
+  padding: 3px 9px; border-radius: 20px;
+}
+.card__age--boy  { color: var(--boy);  border: 1.5px solid var(--border-boy);  }
+.card__age--girl { color: var(--girl); border: 1.5px solid var(--border-girl); }
+
+.card__wish {
+  position: absolute;
+  top: 8px; right: 8px;
+  width: 30px; height: 30px;
+  border-radius: 50%;
+  background: var(--white);
+  border: 2px solid var(--border);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 14px;
+  transition: transform 0.2s, border-color 0.2s;
+  z-index: 2;
+}
+.card__wish:hover        { transform: scale(1.15); border-color: var(--primary); }
+.card__wish--active      { border-color: var(--primary); }
+
+/* Info */
+.card__info  { padding: 0.9rem; flex: 1; }
+
+.card__gender {
+  font-size: 10px; font-weight: 800;
+  letter-spacing: 1.5px; text-transform: uppercase;
+  margin-bottom: 4px;
+}
+.card__gender--boy  { color: var(--boy);  }
+.card__gender--girl { color: var(--girl); }
+
+.card__name {
+  font-size: 13px; font-weight: 700;
+  color: var(--dark); line-height: 1.3;
+  margin-bottom: 7px;
+}
+
+/* Price */
+.card__price { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; margin-bottom: 7px; }
+.card__price-current { font-size: 15px; font-weight: 800; color: var(--dark); }
+.card__price-old     { font-size: 12px; font-weight: 600; color: #ccc; text-decoration: line-through; }
+.card__price-off     { font-size: 11px; font-weight: 800; color: var(--primary); }
+
+/* Sizes */
+.card__sizes { display: flex; gap: 4px; flex-wrap: wrap; margin-bottom: 9px; }
+.card__size  {
+  font-size: 10px; font-weight: 700;
+  padding: 2px 6px;
+  border: 1.5px solid var(--border);
+  border-radius: 6px; color: #ffb3b3;
+}
+
+/* Add Button */
+.card__add-btn {
+  width: 100%;
+  padding: 0.58rem;
+  border-radius: 10px;
+  font-size: 12px; font-weight: 800;
+  color: #fff;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.card__add-btn--boy  { background: linear-gradient(135deg, var(--boy),  #5ba3e8); }
+.card__add-btn--girl { background: linear-gradient(135deg, var(--girl), #ff8eb3); }
+.card__add-btn:hover { transform: translateY(-1px); box-shadow: 0 4px 12px rgba(0,0,0,0.15); }

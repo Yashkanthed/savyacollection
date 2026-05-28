@@ -1,0 +1,71 @@
+/* ============================================
+   Sidebar.css
+   ============================================ */
+
+.sidebar {
+  width: 215px;
+  min-width: 215px;
+  background: var(--white);
+  border-right: 2px solid var(--border);
+  padding: 1.25rem 1rem;
+  overflow-y: auto;
+}
+
+.sidebar__section { margin-bottom: 1.6rem; }
+
+.sidebar__title {
+  font-size: 10px;
+  font-weight: 800;
+  color: #ffb3b3;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  margin-bottom: 0.7rem;
+}
+
+.sidebar__filter-row {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.38rem 0.4rem;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--dark);
+  transition: background 0.15s;
+  cursor: pointer;
+}
+.sidebar__filter-row:hover { background: #fff0f0; }
+.sidebar__filter-row input[type='checkbox'] {
+  accent-color: var(--primary);
+  cursor: pointer;
+  width: 15px; height: 15px;
+}
+
+/* Price */
+.sidebar__price-row { display: flex; align-items: center; gap: 6px; }
+.sidebar__dash      { font-size: 14px; color: #ffb3b3; font-weight: 700; }
+.sidebar__price-inp {
+  flex: 1;
+  padding: 0.45rem 0.5rem;
+  border: 2px solid var(--border);
+  border-radius: 8px;
+  font-size: 12px; font-weight: 700;
+  background: var(--bg);
+  outline: none;
+  color: var(--dark);
+  width: 0;
+}
+.sidebar__price-inp:focus { border-color: var(--primary); }
+
+/* Sort */
+.sidebar__select {
+  width: 100%;
+  padding: 0.55rem 0.7rem;
+  border: 2px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  font-size: 13px; font-weight: 700;
+  outline: none;
+  color: var(--dark);
+}
+.sidebar__select:focus { border-color: var(--primary); }

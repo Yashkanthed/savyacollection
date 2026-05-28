@@ -1,0 +1,64 @@
+/* ============================================
+   index.css — Global Reset & Base Styles
+   Savya Collection Kids Fashion App
+   ============================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary:    #ff6b6b;
+  --primary-2:  #ff8e53;
+  --teal:       #4ecdc4;
+  --boy:        #4a90d9;
+  --girl:       #ff6b9d;
+  --bg:         #fff8f5;
+  --white:      #ffffff;
+  --dark:       #2d1b0e;
+  --muted:      #aaaaaa;
+  --border:     #ffe0e0;
+  --border-boy: #d6eaf8;
+  --border-girl:#fce4ec;
+  --img-boy:    #e8f4fd;
+  --img-girl:   #fce4ec;
+  --font-main:  'Nunito', sans-serif;
+  --font-brand: 'Baloo 2', cursive;
+}
+
+body {
+  font-family: var(--font-main);
+  background: var(--bg);
+  color: var(--dark);
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  font-family: var(--font-main);
+  border: none;
+  background: none;
+}
+
+input,
+select,
+textarea {
+  font-family: var(--font-main);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+ul,
+ol {
+  list-style: none;
+}

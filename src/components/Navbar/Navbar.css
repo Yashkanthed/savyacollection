@@ -1,0 +1,117 @@
+/* ============================================
+   Navbar.css
+   ============================================ */
+
+.navbar {
+  background: #ffffff;
+  border-bottom: 2px solid var(--border);
+  height: 64px;
+  display: flex;
+  align-items: center;
+  padding: 0 1.5rem;
+  gap: 1.5rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* Logo */
+.navbar__logo {
+  font-family: var(--font-brand);
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--primary);
+  cursor: pointer;
+  white-space: nowrap;
+  line-height: 1;
+  flex-shrink: 0;
+}
+.navbar__logo span { color: var(--teal); }
+.navbar__logo small {
+  display: block;
+  font-size: 9px;
+  font-weight: 700;
+  color: #ffb3b3;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-top: -2px;
+  font-family: var(--font-main);
+}
+
+/* Nav Links */
+.navbar__links {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.navbar__link {
+  padding: 0.5rem 1rem;
+  font-size: 14px;
+  font-weight: 700;
+  color: #ccc;
+  border-radius: 10px;
+  transition: all 0.2s;
+  white-space: nowrap;
+  position: relative;
+}
+.navbar__link:hover         { color: var(--primary); background: #fff0f0; }
+.navbar__link--active       { color: var(--primary); background: #fff0f0; }
+
+.navbar__badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  background: var(--primary);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 800;
+  border-radius: 50%;
+  margin-left: 5px;
+  vertical-align: middle;
+}
+
+/* Right */
+.navbar__right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-left: auto;
+}
+
+.navbar__icon-btn {
+  font-size: 22px;
+  position: relative;
+  padding: 4px;
+  line-height: 1;
+  transition: transform 0.2s;
+}
+.navbar__icon-btn:hover { transform: scale(1.12); }
+
+.navbar__badge--cart {
+  position: absolute;
+  top: -4px;
+  right: -6px;
+  margin: 0;
+}
+
+/* User */
+.navbar__user { display: flex; align-items: center; gap: 0.6rem; }
+.navbar__avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary), var(--primary-2));
+  color: #fff;
+  font-size: 14px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.navbar__user-info { display: flex; flex-direction: column; line-height: 1.3; }
+.navbar__username  { font-size: 13px; font-weight: 700; color: var(--dark); }
+.navbar__logout    { font-size: 11px; color: #ffb3b3; font-weight: 600; padding: 0; text-align: left; transition: color 0.2s; }
+.navbar__logout:hover { color: var(--primary); text-decoration: underline; }

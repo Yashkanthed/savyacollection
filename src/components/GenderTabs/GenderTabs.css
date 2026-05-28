@@ -1,0 +1,27 @@
+/* ============================================
+   GenderTabs.css
+   ============================================ */
+
+.gender-tabs {
+  background: var(--white);
+  border-bottom: 2px solid var(--border);
+  display: flex;
+  justify-content: center;
+  padding: 0 1.5rem;
+}
+
+.gender-tabs__btn {
+  padding: 0.65rem 2.5rem;
+  font-size: 14px;
+  font-weight: 800;
+  color: #ccc;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -2px;
+  transition: all 0.2s;
+  letter-spacing: 0.5px;
+}
+.gender-tabs__btn:hover { color: #888; }
+
+.gender-tabs__btn--all.gender-tabs__btn--active  { color: var(--primary-2); border-bottom-color: var(--primary-2); }
+.gender-tabs__btn--boy.gender-tabs__btn--active  { color: var(--boy);       border-bottom-color: var(--boy);       }
+.gender-tabs__btn--girl.gender-tabs__btn--active { color: var(--girl);      border-bottom-color: var(--girl);      }

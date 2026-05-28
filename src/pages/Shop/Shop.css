@@ -1,0 +1,48 @@
+/* ============================================
+   Shop.css
+   ============================================ */
+
+.shop-page { display: flex; flex-direction: column; flex: 1; }
+.shop-page__body { display: flex; flex: 1; min-height: calc(100vh - 110px); }
+
+/* Main */
+.shop-page__main { flex: 1; padding: 1.5rem; background: var(--bg); overflow-y: auto; }
+
+/* Topbar */
+.shop-page__topbar { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.25rem; }
+
+.shop-page__search-wrap { flex: 1; max-width: 440px; position: relative; }
+.shop-page__search-ico  { position: absolute; left: 0.75rem; top: 50%; transform: translateY(-50%); color: #ffb3b3; font-size: 16px; }
+.shop-page__search {
+  width: 100%;
+  padding: 0.6rem 1rem 0.6rem 2.5rem;
+  border: 2px solid var(--border); border-radius: 24px;
+  background: var(--white); font-size: 13px; font-weight: 600;
+  outline: none; transition: all 0.2s; color: var(--dark);
+}
+.shop-page__search:focus { border-color: var(--primary); }
+
+.shop-page__view-toggle { display: flex; gap: 4px; }
+.shop-page__vtbtn {
+  background: none; color: #ccc;
+  font-size: 18px; padding: 6px; border-radius: 8px; transition: all 0.2s;
+}
+.shop-page__vtbtn.active { color: var(--primary); background: #fff0f0; }
+
+/* Heading */
+.shop-page__header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.25rem; }
+.shop-page__title  { font-family: var(--font-brand); font-size: 24px; font-weight: 700; }
+.shop-page__title--all  { color: var(--primary-2); }
+.shop-page__title--boy  { color: var(--boy);  }
+.shop-page__title--girl { color: var(--girl); }
+.shop-page__count { font-size: 13px; font-weight: 700; color: #ffb3b3; }
+
+/* Grid */
+.shop-page__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(185px, 1fr)); gap: 1rem; }
+.shop-page__grid--list { grid-template-columns: 1fr; }
+
+/* Empty */
+.shop-page__empty      { text-align: center; padding: 4rem 2rem; color: #ffb3b3; }
+.shop-page__empty-icon { font-size: 52px; display: block; margin-bottom: 1rem; }
+.shop-page__empty-title{ font-size: 16px; font-weight: 700; color: var(--dark); margin-bottom: 6px; }
+.shop-page__empty-sub  { font-size: 13px; font-weight: 600; }
